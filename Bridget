@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Special Question ❤️</title>
+
+<style>
+body {
+    background: linear-gradient(pink, white);
+    font-family: Arial;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1 {
+    color: red;
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+#yes {
+    background-color: green;
+    color: white;
+}
+
+#no {
+    background-color: red;
+    color: white;
+    position: absolute;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>❤️ My Love ❤️</h1>
+
+<p>
+From the day I met you, everything changed.<br>
+You make me smile in ways I never imagined 😊<br><br>
+
+You are special to me, and I want to be yours forever 💕
+</p>
+
+<h2>Will you be my girlfriend? 💍</h2>
+
+<button id="yes" onclick="yesAnswer()">YES ❤️</button>
+<button id="no" onmouseover="moveButton()">NO 😅</button>
+
+<script>
+
+function yesAnswer() {
+    alert("Yaaay ❤️ You just made me the happiest person alive 🥰");
+}
+
+function moveButton() {
+    var x = Math.random() * window.innerWidth;
+    var y = Math.random() * window.innerHeight;
+
+    document.getElementById("no").style.left = x + "px";
+    document.getElementById("no").style.top = y + "px";
+}
+
+</script>
+
+</body>
+</html>
